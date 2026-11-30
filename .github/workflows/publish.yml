@@ -1,0 +1,19 @@
+name: Publish to pub.dev
+
+# Runs on a version tag (v1.0.0). pub.dev trusts this repository's tag pushes
+# through GitHub's OIDC token, so no credential is stored: on the package's
+# pub.dev admin page, automated publishing is enabled for
+# Bugstackai/bugstack-sdk-dart with the tag pattern v{{version}} and the
+# environment pub.dev.
+on:
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+"
+
+jobs:
+  publish:
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+    with:
+      environment: pub.dev

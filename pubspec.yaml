@@ -1,0 +1,13 @@
+name: bugstack
+version: 1.0.0
+description: Reports your Dart server's errors to Bugstack, which finds the cause in your repository and opens a pull request with the fix.
+homepage: https://bugstack.ai
+repository: https://github.com/Bugstackai/bugstack-sdk-dart
+issue_tracker: https://github.com/Bugstackai/bugstack-sdk-dart/issues
+environment:
+  sdk: ^3.4.0
+dependencies:
+  shelf: ^1.4.0
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
